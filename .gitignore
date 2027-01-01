@@ -2,12 +2,14 @@
 # Anything else dropped in this folder, such as a private note, is ignored.
 /*
 !/published/
+!/_includes/
 !/_pages/
 !/_plugins/
 !/tools/
 !/.github/
 !/.gitignore
 !/_config.yml
+!/favicon.png
 !/index.md
 !/Gemfile
 !/Gemfile.lock

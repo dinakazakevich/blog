@@ -39,6 +39,10 @@ Good to know:
 
 **Without the workflow:** clone this repository into a folder of the vault, add that folder to the vault's `.gitignore`, and push it with GitHub Desktop. Posts are then stored only here, not in the vault's backup.
 
+## Change the favicon
+
+Replace `favicon.png` with another square PNG, 128 pixels or larger. Publishing from Obsidian never touches it.
+
 ## Run it locally
 
 ```bash
