@@ -22,13 +22,11 @@ Here are my most favorite resource where I hunt for these jobs:
 - ProductHunt Jobs <https://www.producthunt.com/jobs>
 - Andreessen Horowitz Portfolio Jobs <https://portfoliojobs.a16z.com/jobs>
 - F6s <https://www.f6s.com/jobs>
-- Getro <https://www.getro.org/jobs>
 - People First Jobs <https://peoplefirstjobs.com/jobs>
 - LandingJobs <https://landing.jobs/jobs>
 - MIT Startup Jobs <https://jobs.orbit.mit.edu/jobs>
 - NODESK <https://nodesk.co/remote-jobs/>
 - WeWorkRemotely [https://weworkremotely.com](https://weworkremotely.com/)
-- Stackoverflow <https://stackoverflow.com/jobs?r=true>
 - Startup.Jobs <https://startup.jobs/>
 - Hacker New Jobs <https://news.ycombinator.com/jobs>
 - EU Remote Jobs <https://euremotejobs.com/jobs/>
@@ -36,5 +34,5 @@ Here are my most favorite resource where I hunt for these jobs:
 - Remotive <https://remotive.io/remote-jobs/>
 - Workable <https://jobs.workable.com/>
 - Skip the Drive <https://www.skipthedrive.com/>
-- Work With Us <https://workwithus.io/>
+- Work With Us <https://workwithus.work/>
 - Twitter, search by the needed title, skills + remote job [https://twitter.com](https://twitter.com/)
