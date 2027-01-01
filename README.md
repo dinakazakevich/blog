@@ -6,20 +6,25 @@ This repository is public, so anyone can read every file in it, including `%%com
 
 ## Publish from Obsidian
 
-This repository sits in a folder of the vault. A note in `published/` is on the blog; a note anywhere else in the vault is private.
+Notes live in the `published` folder of the vault, whose backup goes to a private GitHub repository. After each backup, a workflow there copies that one folder to `published/` here, and the blog rebuilds.
 
-Set up once:
+- **Publish:** move the note and its images into `published`. It goes live with the next backup.
+- **Edit:** change the note in the vault. Changes made in this repository are overwritten.
+- **Unpublish:** move the note out of `published`.
 
-1. Install the **Git** community plugin and sign in to GitHub on the computer.
-2. Run **Git: Clone an existing remote repo** with `https://github.com/dinakazakevich/blog.git`, and give a new folder such as `Blog`. Restart Obsidian.
-3. In the plugin's advanced settings, check that **Repository folder within the vault** is `Blog`, and leave automatic commits off.
+Every backup publishes, so make big edits to a live post in a copy outside `published`.
 
-To publish, move the note and its images into `Blog/published`, then run **Git: Commit-and-sync**. Do the same after editing a note. To unpublish, move the note out and sync again.
+Set up once, in the private vault repository:
+
+1. Create a key pair with `ssh-keygen -t ed25519 -f blog_key -N ""`.
+2. Add `blog_key.pub` to this repository under Settings > Deploy keys, with write access.
+3. Add the contents of `blog_key` to the vault repository under Settings > Secrets and variables > Actions, as `BLOG_DEPLOY_KEY`. Then delete both files.
+4. Add the workflow to the vault repository as `.github/workflows/publish.yml`.
 
 | In Obsidian | On the blog |
 | --- | --- |
 | File name | Title and address. Add a `title` or `slug` property to change either |
-| `date` property (optional) | Publication date. Without it, the day the note was first synced |
+| `date` property (optional) | Publication date. Without it, the day the note first reached this repository |
 | `[[Note]]`, `[[Note#Heading\|text]]` | Link to that post, or plain text if the note is not published |
 | `![[image.png]]`, `![[image.png\|300]]` | Image, with the width if given |
 | `> [!tip] Title` | Quote with a bold title |
@@ -31,7 +36,8 @@ Good to know:
 - If an image was not moved along, the build stops and names it. The blog stays as it was.
 - Renaming a note changes its address, so set `slug` before renaming a published one.
 - Embedding one note in another (`![[Note]]`) gives a link, not the note's text.
-- Notes dropped elsewhere in the `Blog` folder are not uploaded.
+
+**Without the workflow:** clone this repository into a folder of the vault, add that folder to the vault's `.gitignore`, and push it with GitHub Desktop. Posts are then stored only here, not in the vault's backup.
 
 ## Run it locally
 
