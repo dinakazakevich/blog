@@ -1,0 +1,92 @@
+[
+  {
+    "from": "^/why-facebook-jobs-app-is-so-wrong-and-useless/?$",
+    "to": "https://dinakazakevich.github.io/blog/why-facebook-jobs-app-is-so-wrong-and-useless/",
+    "permanent": true
+  },
+  {
+    "from": "^/websites-listing-remote-non-technical-jobs-in-2020/?$",
+    "to": "https://dinakazakevich.github.io/blog/websites-listing-remote-non-technical-jobs-in-2020/",
+    "permanent": true
+  },
+  {
+    "from": "^/beware-of-the-trivial-work-from-home-scams/?$",
+    "to": "https://dinakazakevich.github.io/blog/beware-of-the-trivial-work-from-home-scams/",
+    "permanent": true
+  },
+  {
+    "from": "^/affiliate-disclosure/?$",
+    "to": "https://dinakazakevich.github.io/blog/affiliate-disclosure/",
+    "permanent": true
+  },
+  {
+    "from": "^/find-unique-jobs-faster/?$",
+    "to": "https://dinakazakevich.github.io/blog/find-unique-jobs-faster/",
+    "permanent": true
+  },
+  {
+    "from": "^/quick-recap-on-what-to-check-when-migrating-a-web-app-to-inline-css-styles/?$",
+    "to": "https://dinakazakevich.github.io/blog/quick-recap-on-what-to-check-when-migrating-a-web-app-to-inline-css-styles/",
+    "permanent": true
+  },
+  {
+    "from": "^/guest-mentoring-director-and-blogger/?$",
+    "to": "https://dinakazakevich.github.io/blog/guest-mentoring-director-and-blogger/",
+    "permanent": true
+  },
+  {
+    "from": "^/easiest-way-to-become-a-digital-nomad-in-2020/?$",
+    "to": "https://dinakazakevich.github.io/blog/easiest-way-to-become-a-digital-nomad-in-2020/",
+    "permanent": true
+  },
+  {
+    "from": "^/my-first-youtube-video-is-up/?$",
+    "to": "https://dinakazakevich.github.io/blog/my-first-youtube-video-is-up/",
+    "permanent": true
+  },
+  {
+    "from": "^/work-addiction/?$",
+    "to": "https://dinakazakevich.github.io/blog/work-addiction/",
+    "permanent": true
+  },
+  {
+    "from": "^/where-do-you-hire-russian-coders/?$",
+    "to": "https://dinakazakevich.github.io/blog/where-do-you-hire-russian-coders/",
+    "permanent": true
+  },
+  {
+    "from": "^/pivot-to-a-global-career/?$",
+    "to": "https://dinakazakevich.github.io/blog/pivot-to-a-global-career/",
+    "permanent": true
+  },
+  {
+    "from": "^/websites-listing-full-time-remote-jobs-hiring-globally-regardless-of-location/?$",
+    "to": "https://dinakazakevich.github.io/blog/websites-listing-full-time-remote-jobs-hiring-globally-regardless-of-location/",
+    "permanent": true
+  },
+  {
+    "from": "^/roadmaps-for-tech-professionals/?$",
+    "to": "https://dinakazakevich.github.io/blog/roadmaps-for-tech-professionals/",
+    "permanent": true
+  },
+  {
+    "from": "^/treating-blogging-as-my-second-job-to-stay-consistent/?$",
+    "to": "https://dinakazakevich.github.io/blog/treating-blogging-as-my-second-job-to-stay-consistent/",
+    "permanent": true
+  },
+  {
+    "from": "^/installed-alfred-on-macos/?$",
+    "to": "https://dinakazakevich.github.io/blog/installed-alfred-on-macos/",
+    "permanent": true
+  },
+  {
+    "from": "^/gpt-that-helps-speedin-up-job-search/?$",
+    "to": "https://dinakazakevich.github.io/blog/gpt-that-helps-speedin-up-job-search/",
+    "permanent": true
+  },
+  {
+    "from": "^/rss/?$",
+    "to": "https://dinakazakevich.github.io/blog/feed.xml",
+    "permanent": true
+  }
+]

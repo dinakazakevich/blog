@@ -71,11 +71,25 @@ def prepare(post, images):
         card.replace_with(paragraph)
     for script in soup.find_all(["script", "style"]):
         script.decompose()
+    # Ghost shows the custom excerpt above the post; Minima does not.
+    intro = post["description"]
+    if intro and intro[:40] not in soup.get_text():
+        paragraph, emphasis = soup.new_tag("p"), soup.new_tag("em")
+        emphasis.string = intro.strip()
+        paragraph.append(emphasis)
+        soup.insert(0, paragraph)
+    for paragraph in soup.find_all("p"):
+        if re.fullmatch(r"\s*Photo by .{1,60} (/|on) Unsplash\s*", paragraph.get_text()):
+            paragraph.decompose()  # credit of a dropped cover
     if not images:
         for img in soup.find_all("img"):
             figure = img.find_parent("figure")
             if not img.decomposed:
                 (figure or img).decompose()
+        for rule in soup.find_all("hr"):  # rules that only separated the images
+            following = rule.find_next_sibling()
+            if following is None or following.name == "hr":
+                rule.decompose()
     return soup
 
 
@@ -97,7 +111,8 @@ class Converter(MarkdownConverter):
 
     def escape(self, text, parent_tags):
         text = super().escape(text, parent_tags)
-        # Obsidian syntax that Ghost text did not mean.
+        # Obsidian syntax and HTML tags that Ghost text did not mean.
+        text = re.sub(r"<(?=[a-zA-Z/!?])", r"\\<", text)
         return re.sub(r"(==|%%|\[\[)", lambda m: "\\" + m[1][0] + "\\" + m[1][1], text)
 
 
@@ -143,6 +158,7 @@ def convert(post, site, slugs, images):
         shutil.copyfile(source, target)
         img["src"] = "images/" + urllib.parse.quote(name)
     for link in soup.find_all("a", href=True):
+        link["href"] = link["href"].strip()
         url = urllib.parse.urljoin(site + "/", link["href"])
         if url != site and not url.startswith(site + "/"):
             continue
@@ -208,7 +224,7 @@ def run_verify(args, posts):
         built = BeautifulSoup(page.read_text(), "html.parser")
         new = built.select_one(".post-content")
         checks = {"title": (post["title"].split(), built.select_one(".post-title").get_text().split()), "text": (text(old), text(new))}
-        for name, selector in {"links": "a[href]", "embeds": "iframe", "images": "img", "headings": "h1,h2,h3,h4,h5,h6", "list items": "li"}.items():
+        for name, selector in {"links": "a[href]", "rules": "hr", "embeds": "iframe", "images": "img", "headings": "h1,h2,h3,h4,h5,h6", "list items": "li"}.items():
             checks[name] = (len(old.select(selector)), len(new.select(selector)))
         for name, (a, b) in checks.items():
             if a != b:

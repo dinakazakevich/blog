@@ -8,7 +8,7 @@ This repository is public, so anyone can read every file in it, including `%%com
 
 Notes live in the `published` folder of the vault, whose backup goes to a private GitHub repository. After each backup, a workflow there copies that one folder to `published/` here, and the blog rebuilds.
 
-- **Publish:** move the note and its images into `published`. It goes live with the next backup.
+- **Publish:** move the note into `published`. It goes live with the next backup. Images it shows are taken from the vault's `assets` folder, where Obsidian puts pasted ones.
 - **Edit:** change the note in the vault. Changes made in this repository are overwritten.
 - **Unpublish:** move the note out of `published`.
 
@@ -33,7 +33,7 @@ Set up once, in the private vault repository:
 
 Good to know:
 
-- If an image was not moved along, the build stops and names it. The blog stays as it was.
+- If an image is in neither `assets` nor `published`, the build stops and names it. The blog stays as it was.
 - Renaming a note changes its address, so set `slug` before renaming a published one.
 - Embedding one note in another (`![[Note]]`) gives a link, not the note's text.
 

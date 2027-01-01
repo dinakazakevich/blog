@@ -17,7 +17,7 @@ module Obsidian
   def read_posts(site)
     Dir.glob("#{FOLDER}/**/*.md", :base => site.source).sort.filter_map do |relative|
       doc = Jekyll::Document.new(site.in_source_dir(relative), :site => site, :collection => site.posts)
-      name = File.basename(relative, ".md")
+      name = File.basename(relative, ".md").strip
       own = front_matter(doc.path, relative)
       doc.data["date"] = first_commit(site, relative) unless own["date"]
       doc.read
