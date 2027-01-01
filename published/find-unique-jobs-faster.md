@@ -87,6 +87,10 @@ Google also allows configuring alerts in a way that when a new job posting is pu
 - Configure frequency, region, and email you’d like the notifications to be delivered to
 - Hit “Create Alert”
 
+![](https://cdn-images-1.medium.com/max/1600/1*QXIX8lxtY2I6_inB8P44mQ.png)
+
+![](https://cdn-images-1.medium.com/max/1600/1*3on7QbsERUOOL7lTWUAphg.png)
+
 I also recommend creating a new folder in your inbox to filter out these notifications to to prevent your inbox from cluttering. This option is really powerful because you can configure the search to deliver any sort of job postings to your inbox as soon as they are indexed by Google, you can even configure it to include a specific company website and you can also use these tips to refine your searches in your daily life.
 
 If you are interested in learning more about Google Search Operators and how they work, you can check out this detailed [list](https://docs.google.com/document/d/1ydVaJJeL1EYbWtlfj9TPfBTE5IBADkQfZrQaBZxqXGs/edit) by Daniel M. Russell. It can help you improve your daily search skills.

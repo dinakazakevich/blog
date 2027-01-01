@@ -59,7 +59,7 @@ def read_export(path, site):
     return posts
 
 
-def prepare(post, images):
+def prepare(post, images, drop=()):
     """Parse a post and remove what is dropped on purpose."""
     soup = BeautifulSoup(post["html"], "html.parser")
     for card in soup.select(".kg-bookmark-card"):
@@ -81,6 +81,9 @@ def prepare(post, images):
     for paragraph in soup.find_all("p"):
         if re.fullmatch(r"\s*Photo by .{1,60} (/|on) Unsplash\s*", paragraph.get_text()):
             paragraph.decompose()  # credit of a dropped cover
+    for img in soup.find_all("img"):
+        if images and img["src"].endswith(tuple(drop)):
+            (img.find_parent("figure") or img).decompose()
     if not images:
         for img in soup.find_all("img"):
             figure = img.find_parent("figure")
@@ -136,8 +139,8 @@ def note_image(src, site):
     return name
 
 
-def convert(post, site, slugs, images):
-    soup = prepare(post, images)
+def convert(post, site, slugs, images, drop=()):
+    soup = prepare(post, images, drop)
     for card in soup.select("[class*='-card']"):
         for name in card.get("class", []):
             kind = re.fullmatch(r"kg-(\w+)-card", name)
@@ -156,7 +159,10 @@ def convert(post, site, slugs, images):
             sys.exit(f"{post['slug']} needs {name}, which is not in {images}")
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, target)
-        img["src"] = "images/" + urllib.parse.quote(name)
+        if img.find_parent(class_="kg-gallery-card"):
+            img.replace_with(f"GALLERY<{name}>")
+        else:
+            img["src"] = "images/" + urllib.parse.quote(name)
     for link in soup.find_all("a", href=True):
         link["href"] = link["href"].strip()
         url = urllib.parse.urljoin(site + "/", link["href"])
@@ -173,6 +179,8 @@ def convert(post, site, slugs, images):
             link["href"] = url
     markdown = Converter(heading_style="ATX", bullets="-", newline_style="backslash",
                          code_language_callback=code_language).convert_soup(soup)
+    # Galleries become small images side by side, which open at full size.
+    markdown = re.sub(r"\s*GALLERY\\?<(.+?)>\s*", lambda m: f" ![[images/{m[1].replace(chr(92), '')}|230]] ", markdown)
     return re.sub(r"\n{3,}", "\n\n", markdown).strip() + "\n"
 
 
@@ -192,7 +200,7 @@ def run_import(args, posts):
     if clash := slugs & RESERVED:
         sys.exit(f"These addresses clash with pages of this site: {sorted(clash)}")
     for post in posts:
-        body = convert(post, args.site, slugs, args.images)
+        body = convert(post, args.site, slugs, args.images, args.drop)
         date = datetime.fromisoformat(post["date"].replace("Z", "+00:00")).astimezone(timezone.utc)
         front = {"title": post["title"], "date": f"{date:%Y-%m-%dT%H:%M:%S}", "description": post["description"],
                  "tags": [re.sub(r"\W+", "-", t.lower()).strip("-") for t in post["tags"]]}  # Obsidian tags have no spaces
@@ -220,11 +228,11 @@ def run_verify(args, posts):
             print(f"MISSING {post['slug']}")
             problems += 1
             continue
-        old = prepare(post, args.images)
+        old = prepare(post, args.images, args.drop)
         built = BeautifulSoup(page.read_text(), "html.parser")
         new = built.select_one(".post-content")
         checks = {"title": (post["title"].split(), built.select_one(".post-title").get_text().split()), "text": (text(old), text(new))}
-        for name, selector in {"links": "a[href]", "rules": "hr", "embeds": "iframe", "images": "img", "headings": "h1,h2,h3,h4,h5,h6", "list items": "li"}.items():
+        for name, selector in {"links": "a[href]:not(.full-size)", "rules": "hr", "embeds": "iframe", "images": "img", "headings": "h1,h2,h3,h4,h5,h6", "list items": "li"}.items():
             checks[name] = (len(old.select(selector)), len(new.select(selector)))
         for name, (a, b) in checks.items():
             if a != b:
@@ -240,6 +248,7 @@ if __name__ == "__main__":
     parser.add_argument("export")
     parser.add_argument("--site", required=True, help="address of the Ghost blog")
     parser.add_argument("--images", help="copy of Ghost's content/images folder")
+    parser.add_argument("--drop", action="append", default=[], metavar="NAME", help="leave out the image whose address ends in NAME")
     args = parser.parse_args()
     args.site = args.site.rstrip("/")
     {"report": run_report, "import": run_import, "verify": run_verify}[args.command](args, read_export(args.export, args.site))

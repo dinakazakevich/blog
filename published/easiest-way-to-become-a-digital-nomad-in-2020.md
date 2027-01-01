@@ -30,6 +30,10 @@ Considering the above, how much time do you think is left for you to do the actu
 
 The good news is that there is a way of avoiding or at least minimizing the above. For some reason, location independence of digital nomads is mostly attributed to people doing freelance jobs or owning some sort of business. Not many people talk and write about such options that allow minimizing this metawork while building a very successful career in international companies. Here is the hack — a full-time remote job as an independent contractor is a solution. There I said, support the post with your likes but for those who want more detail, I laid them out below.
 
+![](images/2020/08/image-12.png)
+
+*Powered by [Xmind](https://www.xmind.net/)*
+
 And it doesn’t always have to be independent contractor terms, it’s just happened to be so in my case. There are plenty of companies willing to hire you legally, full time, with full social security package including healthcare and retirement benefits as well as paid time off, if you are legally authorized to work in the country of the company registration. But even if you’re not legally authorized to work say in US, Canada, or Europe, it is a common practice to compensate you for those expenses and provide the same time off as if you were a full-time employee. Examples would be Hotjar, Basecamp, Zapier, InVision, GitHub, GitLab and they compete with each other for the best applicants in the job market by providing the best terms they can afford.
 
 I used to be longing for quitting my daily commutes, traveling all year round and not having to go out into the rainy foggy air in the winter every single weekday. A solution Google advised was freelancing or starting a blog but after several sleepless nights in attempts to type out some coherent thoughts I gave up on this idea. I had to support myself, I had rent to pay and I had to go back to my office cubicle to do the job I didn’t enjoy. But I didn’t give up the hope and finally, I landed a full-time independent contractor position doing copy-writing for a Silicon Valley startup which turned to be my life changer.

@@ -90,7 +90,9 @@ module Obsidian
       alt = CGI.escapeHTML((options - [size]).first || "")
       width, height = size.to_s.split("x")
       attributes = [(%(width="#{width}") if width), (%(height="#{height}") if height)].compact.map { |a| " #{a}" }.join
-      %(<img src="#{file_url(name)}" alt="#{alt}"#{attributes}>)
+      url = file_url(name)
+      image = %(<img src="#{url}" alt="#{alt}"#{attributes}>)
+      size ? %(<a class="full-size" href="#{url}">#{image}</a>) : image
     end
 
     def link(target)

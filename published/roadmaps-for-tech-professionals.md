@@ -19,4 +19,4 @@ They seem pretty accurate and up-to-date. There is a large open-source community
 \
 The tool is free, be sure to check it out. They've got roadmaps for all kinds of engineering roles as well as for QA, DevOps, UX Designers, and since most recently for Prompt Engineers. Pretty cool, huh? \
 \
-Examples of roadmaps. Source: the original website used solely for demonstration purposes
+Examples of roadmaps. Source: the original website used solely for demonstration purposes ![[images/2023/07/frontend.png|230]]  ![[images/2023/07/qa.png|230]]  ![[images/2023/07/IMG_6828.jpg|230]]

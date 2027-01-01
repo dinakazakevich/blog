@@ -9,6 +9,8 @@ It’s been long that I promised to bring over some international guests, so I�
 
 Hey there, I’m Sarah a mid-twenties woman from the United States. I work for a small program in Indiana that trains university students to be job coaches/mentors for incarcerated teens in our Indiana prisons. I’ve been lucky enough to be able to take my role remote in the past six months and I’ve been working and traveling my way around the globe since about May of 2018.
 
+![](images/2020/08/image-7.png)
+
 To that end, I blog at [**Suitcase Six**](https://suitcasesix.com/)about sustainable travel for working women. I’m super passionate about being able to fit travel into our lives as women who still have strong careers we’re excited about. I also am passionate about trying to live more sustainably and protect our fragile planet. My favorite hobby is travel and right now I’m on a 180-days-around-the-world style trip, literally working around the entire northern hemisphere. I started in Chicago flying out to Norway and have been going east through Europe, Asia, and back to North America until I hit Chicago again.
 
 (Shameless plug to follow the journey on **Instagram @**[**SuitcaseSix**](https://www.instagram.com/suitcasesix/)or at [**SuitcaseSix.com**](https://suitcasesix.com/)on the blog.)
@@ -27,6 +29,8 @@ If I work through my inbox in time on a given day, I turn my attention to our ot
 
 Right now, I’m working about 20 hours a week while traveling. I try to do 4 hours a day, Monday-Friday, generally first thing in the morning or before going to bed depending on the time zone and when my colleagues are awake. This leaves the weekends and half-days for travel and exploring.
 
+![](images/2020/08/image-8.png)
+
 **What skills and traits enable you to do your job? What do people need to know/learn to do a similar job to yours?**
 
 I’m a super organized person and work best independently, on most days. Being organized is critical because I have to keep track of 20–30 people who are in different stages of paperwork, applications, training, etc. I have to make sure that I’m following up with where they are in the process, checking in if I haven’t heard back from them, and also attending to any urgent questions issues our mentors might be having.
@@ -40,6 +44,8 @@ More tangibly, I have some basic website design and social media skills, and str
 **There are lots advantages of remote working, what were the challenges for you personally when you just started working remotely and how did you cope with them?**
 
 The two hardest things for me have been finding reliable wifi when I’m staying in hostel or on the road, and dealing with the time zone differences. This mostly comes into play when I need to have meetings via Skype with colleagues or potential mentors. It’s sometimes really challenging to do when you need to be at a meeting at 1 am in the morning, your hostel wi-fi is down, and there aren’t any cafes open in the area where you can go to work. It just requires a lot of planning and open communication about the situation though. When I’ve been worried I might lose connection during a big meeting, I’ve made sure a colleague was able to cover my talking points in case I got disconnected so they could carry on without me.
+
+![](images/2020/08/image-9.png)
 
 **What were (if any) your illusions about remote work?**
 
@@ -61,6 +67,8 @@ Working remotely *while* I travel has allowed me to pay for my travels when I wo
 
 I am super frugal at home though and try to spend money only on the essentials. I had an old car, buy used clothes, don’t spend a lot of money out at events, had a small apartment and minimal bills (I was living rent-free at my mom’s house for a while which was a blessing). I try to save as much money as possible for my travels, and saved for about 2 years to be able to afford this current long-term trip. And when I travel, I try to stay at the most affordable hostels, choose cheaper cities where possible, and save money wherever I can to stretch my travels as far as possible.
 
+![](images/2020/08/image-10.png)
+
 **Remote work implies some sort of loneliness as you’ve got nobody to chat with at the coffee machine, sometimes you haven’t even got a coffee machine. How do you handle this? Where do you find new people? How do you socialize and maintain existing relationships?**
 
 I absolutely do get lonely sometimes. When I’m feeling that way, I make sure to schedule a call with my best friends, boyfriend, or family. I stay in a lot of hostels where it’s a lot easier to meet people too. I’ve also found that doing group tours are a great way to meet other travelers, especially when they’re multiple days in length. Traveling along with strangers for a while quickly turns them into friends. But the great thing about being remote is you can go wherever you want. If you’re feeling lonely, move your office back to home for a bit, or to a bustling café. And consider staying in one place longer — it’s hard to meet people if you’re bouncing from city to city everyday but sticking around in the same place for a few weeks gives you a chance to make some real connections.
@@ -72,6 +80,8 @@ I definitely think it’s possible. I’ve met a lot of people as I’ve been ab
 **How about medical insurance and social security when you’re a digital nomad? Have you figured it out for yourself?**
 
 I have NOT figured this out yet at all. I’m hoping someday I can find a remote gig with enough benefits that I can have some of this covered. Right now, I am still on my mom’s insurance for a year, and also have a travel insurance plan with World Nomads. But my savings have come to an abrupt halt since I’ve been travelling which is something I’ve got to sort out. Making more money would mean I could file some of that away but as it is, financial security is a challenge for me at the moment.
+
+![](images/2020/08/image-11.png)
 
 **What advice would you give to the people who are only now starting their careers or start considering it?**
 

@@ -26,7 +26,7 @@ Set up once, in the private vault repository:
 | File name | Title and address. Add a `title` or `slug` property to change either |
 | `date` property (optional) | Publication date. Without it, the day the note first reached this repository |
 | `[[Note]]`, `[[Note#Heading\|text]]` | Link to that post, or plain text if the note is not published |
-| `![[image.png]]`, `![[image.png\|300]]` | Image, with the width if given |
+| `![[image.png]]`, `![[image.png\|300]]` | Image. With a width, it opens at full size when clicked |
 | `> [!tip] Title` | Quote with a bold title |
 | `==text==` | Highlight |
 | `%%text%%` | Left out of the page |

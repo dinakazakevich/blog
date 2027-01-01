@@ -11,4 +11,6 @@ Same if you are posting a job, you have to select a city to tie this post to. Th
 
 The same problem I saw on LinkedIn 4 years ago when I was searching for my first remote job but they seem to have addressed it by adding a “Commute” category just recently which made me go “dah!”
 
+![](images/2020/06/image-1.png)
+
 I’m really outraged that Facebook being an industry and business leader doesn’t show their awareness about the weight of the remote work market and what other companies are doing. Thus they discriminate and neglect the entire cluster of its potential users. I tried searching by “remote” keyword but the top 10 jobs were not even partially remote. I don’t see Facebook as often as I used to but this was actually their chance to bring me back to their platform and they wasted it by not adding this one damn filter.
