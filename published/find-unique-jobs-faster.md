@@ -82,7 +82,7 @@ Google also allows configuring alerts in a way that when a new job posting is pu
 - Go to the Google Alerts page <https://www.google.com/alerts>
 - You need to log in using your Google account
 - Now enter your search string e.g. \
-  `javascript OR node.js “remote" site:https//jobs.lever.co/*`
+  `javascript OR node.js “remote" site:https://jobs.lever.co/*`
 - Hit “Show Options”
 - Configure frequency, region, and email you’d like the notifications to be delivered to
 - Hit “Create Alert”
