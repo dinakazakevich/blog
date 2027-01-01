@@ -1,0 +1,35 @@
+title: Dina's blog
+author: Dina Kazakevich
+description: Notes on testing, automation and working remotely.
+url: https://dinakazakevich.github.io
+baseurl: /blog # must match the repository name
+permalink: /:title/ # Ghost used /slug/, so posts keep their old slug
+timezone: Etc/UTC
+future: true # a shared note goes live at once, whatever its date or time zone
+excerpt_separator: "" # _plugins/obsidian.rb writes the summaries
+
+theme: minima
+header_pages:
+  - _pages/about.md
+  - _pages/projects.md
+github_username: dinakazakevich
+linkedin_username: dinakazakevich
+twitter_username: dinakazakevich
+rss: RSS
+
+plugins:
+  - jekyll-feed
+  - jekyll-seo-tag
+  - jekyll-sitemap
+
+include: [_pages]
+exclude: [Posts, Gemfile, Gemfile.lock, README.md, tools, vendor] # _plugins/obsidian.rb reads Posts
+
+markdown: CommonMark
+commonmark:
+  options: [UNSAFE, HARDBREAKS, FOOTNOTES, SMART]
+  extensions: [table, strikethrough, autolink, tasklist]
+
+sass:
+  quiet_deps: true
+  silence_deprecations: [import]
