@@ -1,5 +1,5 @@
 ---
-title: "Websites listing full time remote jobs hiring globally for location independent, distributed companies"
+title: "Where to find remote jobs that hire worldwide"
 date: 2022-01-15T13:14:00
 description: "Hey, there! I handpick cool remote jobs that I share in my Telegram channel. I try to select companies that are trustworthy, that have funding and are considering international candidates."
 tags: ["job-search"]
