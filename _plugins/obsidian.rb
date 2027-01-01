@@ -96,8 +96,10 @@ module Obsidian
     def link(target)
       address, label = target.split(/\\?\|/, 2).map(&:strip)
       note, heading = address.split("#", 2)
+      heading = heading&.split("#")&.last # [[Note#Part#Detail]] means Detail
+      heading = nil if heading.to_s.start_with?("^") # paragraph links open the post itself
       label ||= note.empty? ? heading : File.basename(note)
-      return "[#{label}](##{Obsidian.heading_id(heading)})" if note.empty?
+      return "[#{label}](##{Obsidian.heading_id(heading)})" if note.empty? && heading
       return "[#{label}](#{file_url(note)})" if File.extname(note).match?(/\A\.(?!md\z)[a-z]\w{1,4}\z/i) && find_file(note)
 
       url = note_url(note)

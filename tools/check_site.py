@@ -12,6 +12,7 @@ repo = Path(__file__).resolve().parent.parent
 config = (repo / "_config.yml").read_text()
 host, base = (re.search(rf"(?m)^{key}:\s*([^\s#]+)", config).group(1).rstrip("/") for key in ("url", "baseurl"))
 problems = []
+warnings = []
 
 
 def exists(path):
@@ -27,6 +28,10 @@ class Links(HTMLParser):
             url = urlparse(value)
             if url.netloc and f"{url.scheme}://{url.netloc}" != host:
                 continue
+            if url.scheme in ("", "http", "https") and url.fragment:
+                target = root / unquote(url.path[len(base):]).lstrip("/") / "index.html" if url.path else file
+                if target.is_file() and f'id="{unquote(url.fragment)}"' not in target.read_text():
+                    warnings.append(f"WARNING {page}: {value} points to a heading that does not exist")
             if url.scheme not in ("", "http", "https") or not url.path:
                 continue
             if not (url.path + "/").startswith(base + "/"):
@@ -50,5 +55,5 @@ if not (root / "feed.xml").is_file():
 elif any((repo / "published").rglob("*.md")) and "<entry" not in (root / "feed.xml").read_text():
     problems.append("feed.xml has no posts")
 
-print("\n".join(problems) or f"{len(pages)} pages OK")
+print("\n".join(warnings + problems) if problems or warnings else f"{len(pages)} pages OK")
 sys.exit(bool(problems))
