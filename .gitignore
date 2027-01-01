@@ -1,6 +1,16 @@
-_site
-.jekyll-cache
-.bundle
-vendor
+# This repository is public and sits inside a private Obsidian vault, so only the
+# files named here are ever uploaded. Anything else dropped in this folder is ignored.
+/*
+!/published/
+!/_pages/
+!/_plugins/
+!/tools/
+!/.github/
+!/.gitignore
+!/_config.yml
+!/index.md
+!/Gemfile
+!/Gemfile.lock
+!/README.md
 __pycache__
 .DS_Store

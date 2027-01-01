@@ -1,10 +1,12 @@
 # frozen_string_literal: true
 
-# Publishes the notes in Posts/ as blog posts, written the way Obsidian saves them.
-# A note needs a `date` property. Title and address come from the file name unless
-# the note has `title` or `slug` properties.
+# Publishes every note in published/ as a blog post, written the way Obsidian saves it.
+# Title and address come from the file name and the date from the first commit, unless
+# the note has `title`, `slug` or `date` properties.
+require "open3"
+
 module Obsidian
-  FOLDER = "Posts"
+  FOLDER = "published"
   # Code is matched first so that nothing inside it is changed.
   CODE = /^(?<fence>`{3,}|~{3,}).*?^\k<fence>[`~]*\s*$|(?<tick>`+)(?!`)[^\n]+?(?<!`)\k<tick>(?!`)/m.freeze
 
@@ -17,8 +19,7 @@ module Obsidian
       doc = Jekyll::Document.new(site.in_source_dir(relative), :site => site, :collection => site.posts)
       name = File.basename(relative, ".md")
       own = front_matter(doc.path, relative)
-      raise Jekyll::Errors::FatalException, "#{relative} needs a date property, such as date: 2027-01-31" unless own["date"]
-
+      doc.data["date"] = first_commit(site, relative) unless own["date"]
       doc.read
       doc.data["title"] = (own["title"] || name).to_s
       doc.data["slug"] = Jekyll::Utils.slugify((own["slug"] || name).to_s)
@@ -28,6 +29,12 @@ module Obsidian
       doc.data["note"] = name
       doc if site.publisher.publish?(doc)
     end
+  end
+
+  # When the note was first committed, or now if it has not been.
+  def first_commit(site, relative)
+    log, = Open3.capture2("git", "-C", site.source, "log", "--follow", "--diff-filter=A", "--format=%aI", "--", relative, :err => File::NULL)
+    log.empty? ? site.time : Time.parse(log.lines.last)
   end
 
   def front_matter(path, relative)
@@ -40,7 +47,8 @@ module Obsidian
     def initialize(site)
       @site = site
       @posts = site.posts.docs.to_h { |doc| [doc.data["note"].to_s.downcase, doc] }
-      @files = Dir.glob("Attachments/**/*", :base => site.source).select { |f| File.file?(site.in_source_dir(f)) }
+      @files = Dir.glob("#{FOLDER}/**/*.*", :base => site.source).reject { |f| f.end_with?(".md") }
+      @used = Set.new
     end
 
     def convert(doc)
@@ -113,16 +121,27 @@ module Obsidian
       nil
     end
 
+    # Obsidian writes a file name, a path from the vault or a path from the note.
     def find_file(name)
       wanted = Addressable::URI.unencode(name).sub(%r!\A(\.\.?/)+!, "").downcase
-      @files.find { |f| f.downcase == wanted } || @files.find { |f| f.downcase.end_with?("/#{File.basename(wanted)}") }
+      [wanted, File.basename(wanted)].each do |ending|
+        found = @files.select { |f| f.downcase.end_with?("/#{ending}") }
+        return found.first if found.one?
+        fail_build("uses #{name}, but there are several: #{found.join(", ")}") if found.any?
+      end
+      nil
     end
 
     def file_url(name)
-      file = find_file(name)
-      raise Jekyll::Errors::FatalException, "#{@doc.relative_path} uses #{name}, which is not in Attachments" unless file
-
+      file = find_file(name) || fail_build("uses #{name}. Move that file into the #{FOLDER} folder too")
+      if @used.add?(file)
+        @site.static_files << Jekyll::StaticFile.new(@site, @site.source, File.dirname(file), File.basename(file))
+      end
       "#{@site.baseurl}/#{Jekyll::URL.escape_path(file)}"
+    end
+
+    def fail_build(message)
+      raise Jekyll::Errors::FatalException, "#{@doc.relative_path} #{message}"
     end
 
     def warn_about(message)

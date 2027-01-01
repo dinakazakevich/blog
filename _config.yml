@@ -5,7 +5,7 @@ url: https://dinakazakevich.github.io
 baseurl: /blog # must match the repository name
 permalink: /:title/ # Ghost used /slug/, so posts keep their old slug
 timezone: Etc/UTC
-future: true # a shared note goes live at once, whatever its date or time zone
+future: true # a moved note goes live at once, whatever its date or time zone
 excerpt_separator: "" # _plugins/obsidian.rb writes the summaries
 
 theme: minima
@@ -23,7 +23,7 @@ plugins:
   - jekyll-sitemap
 
 include: [_pages]
-exclude: [Posts, Gemfile, Gemfile.lock, README.md, tools, vendor] # _plugins/obsidian.rb reads Posts
+exclude: [published, Gemfile, Gemfile.lock, README.md, tools, vendor] # _plugins/obsidian.rb reads published
 
 markdown: CommonMark
 commonmark:

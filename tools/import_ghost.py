@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Turn the published posts of a Ghost export into notes in Posts/.
+"""Turn the published posts of a Ghost export into notes in published/.
 
     python3 tools/import_ghost.py report  export.json --site https://example.com
     python3 tools/import_ghost.py import  export.json --site https://example.com [--images FOLDER]
@@ -24,7 +24,7 @@ from bs4 import BeautifulSoup
 from markdownify import MarkdownConverter
 
 ROOT = Path(__file__).resolve().parent.parent
-RESERVED = {"about", "projects", "tag", "assets", "attachments", "404"}
+RESERVED = {"about", "projects", "tag", "assets", "published", "404"}
 KNOWN_CARDS = {"image", "gallery", "embed", "bookmark", "code", "html", "markdown", "hr", "button"}
 
 
@@ -136,12 +136,12 @@ def convert(post, site, slugs, images):
         if name is None:
             print(f"CHECK: {post['slug']} shows an image hosted elsewhere: {img['src']}")
             continue
-        source, target = Path(images) / name, ROOT / "Attachments" / "ghost" / name
+        source, target = Path(images) / name, ROOT / "published" / "images" / name
         if not source.is_file():
             sys.exit(f"{post['slug']} needs {name}, which is not in {images}")
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copyfile(source, target)
-        img["src"] = "../Attachments/ghost/" + urllib.parse.quote(name)
+        img["src"] = "images/" + urllib.parse.quote(name)
     for link in soup.find_all("a", href=True):
         url = urllib.parse.urljoin(site + "/", link["href"])
         if url != site and not url.startswith(site + "/"):
@@ -181,7 +181,7 @@ def run_import(args, posts):
         front = {"title": post["title"], "date": f"{date:%Y-%m-%dT%H:%M:%S}", "description": post["description"],
                  "tags": [re.sub(r"\W+", "-", t.lower()).strip("-") for t in post["tags"]]}  # Obsidian tags have no spaces
         lines = [f"{key}: {value if key == 'date' else json.dumps(value, ensure_ascii=False)}" for key, value in front.items() if value]
-        (ROOT / "Posts" / f"{post['slug']}.md").write_text("---\n" + "\n".join(lines) + "\n---\n\n" + body)
+        (ROOT / "published" / f"{post['slug']}.md").write_text("---\n" + "\n".join(lines) + "\n---\n\n" + body)
 
     new_base = config("url") + config("baseurl")
     with open(ROOT / "tools" / "redirects.csv", "w", newline="") as out:

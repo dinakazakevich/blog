@@ -47,7 +47,7 @@ if redirects.exists():
             problems.append(f"migrated post missing: {row['new_url']}")
 if not (root / "feed.xml").is_file():
     problems.append("feed.xml is missing")
-elif any((repo / "Posts").rglob("*.md")) and "<entry" not in (root / "feed.xml").read_text():
+elif any((repo / "published").rglob("*.md")) and "<entry" not in (root / "feed.xml").read_text():
     problems.append("feed.xml has no posts")
 
 print("\n".join(problems) or f"{len(pages)} pages OK")
