@@ -6,8 +6,8 @@
   },
   {
     "from": "^/websites-listing-remote-non-technical-jobs-in-2020/?$",
-    "to": "https://dinakazakevich.github.io/blog/websites-listing-remote-non-technical-jobs-in-2020/",
-    "permanent": true
+    "to": "https://dinakazakevich.github.io/blog/",
+    "permanent": false
   },
   {
     "from": "^/beware-of-the-trivial-work-from-home-scams/?$",
@@ -16,8 +16,8 @@
   },
   {
     "from": "^/affiliate-disclosure/?$",
-    "to": "https://dinakazakevich.github.io/blog/affiliate-disclosure/",
-    "permanent": true
+    "to": "https://dinakazakevich.github.io/blog/",
+    "permanent": false
   },
   {
     "from": "^/find-unique-jobs-faster/?$",
@@ -51,8 +51,8 @@
   },
   {
     "from": "^/where-do-you-hire-russian-coders/?$",
-    "to": "https://dinakazakevich.github.io/blog/where-do-you-hire-russian-coders/",
-    "permanent": true
+    "to": "https://dinakazakevich.github.io/blog/",
+    "permanent": false
   },
   {
     "from": "^/pivot-to-a-global-career/?$",
@@ -81,8 +81,8 @@
   },
   {
     "from": "^/gpt-that-helps-speedin-up-job-search/?$",
-    "to": "https://dinakazakevich.github.io/blog/gpt-that-helps-speedin-up-job-search/",
-    "permanent": true
+    "to": "https://dinakazakevich.github.io/blog/",
+    "permanent": false
   },
   {
     "from": "^/rss/?$",
