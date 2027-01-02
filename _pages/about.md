@@ -4,7 +4,7 @@ title: About
 permalink: /about/
 ---
 
-Hi, I'm Dina. I love figuring out how things work, and how they break, which is why I test software. I've been doing it as a digital nomad since 2013.
+Hi, I'm Dina. I love figuring out how things work, and how they break, which is why I've been testing software since 2018. I've been a digital nomad even longer, since 2013.
 
 Away from work, I ski, knit, meditate and play with gadgets, especially retro technology. I also love connecting with people, so if any of that sounds like you, we'll probably get along.
 
