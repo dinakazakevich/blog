@@ -1,0 +1,22 @@
+# This repository is public, so only the files named here are ever uploaded.
+# Anything else dropped in this folder, such as a private note, is ignored.
+/*
+!/published/
+!/_includes/
+!/_layouts/
+!/_pages/
+!/assets/
+/assets/*
+!/assets/main.scss
+!/_plugins/
+!/tools/
+!/.github/
+!/.gitignore
+!/_config.yml
+!/favicon.png
+!/index.md
+!/Gemfile
+!/Gemfile.lock
+!/README.md
+__pycache__
+.DS_Store

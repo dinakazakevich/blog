@@ -1,0 +1,24 @@
+---
+# Replaces Minima's main.scss to make the text smaller and the gaps under headings tighter
+---
+
+$base-font-size: 15px; // Minima's own is 16px
+
+@import "minima";
+
+.site-title { @include relative-font-size(1.4); }
+
+.page-content { padding-top: 12px; }
+
+.post-list h2 { margin-bottom: 0; line-height: 1.3; }
+.post-link { @include relative-font-size(1.2); }
+.post-summary { margin-bottom: 0; }
+
+.post-title { @include relative-font-size(1.9); letter-spacing: -0.5px; line-height: 1.2; }
+.post-header { margin-bottom: 12px; }
+.post-content {
+  h1, h2, h3, h4 { margin-bottom: 4px; }
+  h1, h2 { @include relative-font-size(1.5); }
+  h3 { @include relative-font-size(1.3); }
+  h4 { @include relative-font-size(1.1); }
+}
