@@ -6,7 +6,7 @@ permalink: /about/
 
 Hi, I'm Dina. I've been a digital nomad since 2013, and I test software for a living.
 
-Away from work, I'm into skiing, gadgets and connecting with people. If you share any of those, we'll probably get along.
+Away from work, I ski, knit, meditate and play with gadgets. I also love connecting with people, so if any of that sounds like you, we'll probably get along.
 
 I keep a list of productivity tricks and apps to try, and I rarely get around to them. [Alfred]({{ '/installed-alfred-on-macos/' | relative_url }}) is one that made it off the list. I also once decided to [hire myself]({{ '/treating-blogging-as-my-second-job-to-stay-consistent/' | relative_url }}) for a part-time job, just to be consistent with my YouTube channel.
 
