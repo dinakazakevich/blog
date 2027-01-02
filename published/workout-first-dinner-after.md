@@ -1,6 +1,6 @@
 ---
 title: "Workout first, dinner after"
-date: 2027-01-01T00:00:00
+date: 2024-04-08T00:00:00
 description: "Why I like doing something active with friends before we sit down to eat."
 ---
 
