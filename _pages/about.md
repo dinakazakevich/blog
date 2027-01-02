@@ -4,8 +4,12 @@ title: About
 permalink: /about/
 ---
 
-I'm a dedicated Quality Engineer driven by a passion for productivity, automation, and the shift-left philosophy. I design, build, and maintain comprehensive full-cycle testing and automation frameworks, and institute a structured culture of quality in organizations that previously lacked established infrastructure or processes.
+Hi, I'm Dina. I test software for a living, and I found my first remote job around 2015.
 
-I'm experienced in testing complex features, leading testing efforts in cross-functional teams, writing and maintaining automation with Playwright, Cypress, Postman, and TypeScript, and mentoring QA professionals. I've worked with companies including Adalo, TestLauncher, Evolve IP, and Invoice Simple.
+Working from anywhere was the dream, and it changed my life. It also showed me that I'm not great at switching off, so I [wrote about that too]({{ '/work-addiction/' | relative_url }}).
 
-I work best in teams that value collaboration, autonomy, and a quality-first mindset, keeping things efficient, flexible, and fun to build together.
+I keep a list of productivity tricks and apps to try, and I rarely get around to them. [Alfred]({{ '/installed-alfred-on-macos/' | relative_url }}) is one that made it off the list. I also once decided to [hire myself]({{ '/treating-blogging-as-my-second-job-to-stay-consistent/' | relative_url }}) for a part-time job, just to be consistent with my YouTube channel.
+
+This blog is where I put the things I figure out along the way: testing, remote work, and whatever I'm trying out at the moment.
+
+If you're here for the work side, it's on my [GitHub profile](https://github.com/dinakazakevich). Or come say hi on [LinkedIn](https://www.linkedin.com/in/dinakazakevich/).
