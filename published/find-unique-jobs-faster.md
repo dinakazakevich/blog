@@ -1,7 +1,7 @@
 ---
 title: "Find hidden job postings faster for remote work, work from home"
 date: 2020-07-05T15:42:28
-description: "Try using Google Search operators and my hacks with it, here is a step-by-step walk-through. This can help you find job opportunities that are not advertised on any job boards. You can set up notifications for them and get to be one of the earliest applicants."
+description: "Try using Google Search operators and my hacks with it, here is a step-by-step walk-through. This can help you find job opportunities that are not advertised on any job boards."
 tags: ["job-search"]
 ---
 
@@ -9,7 +9,7 @@ tags: ["job-search"]
 
 I'm writing this article to share one of the best hacks to find the latest job opportunities the exist out there. I’ve helped many developers to find new remote jobs but even they, very technically savvy people, tend to underestimate the power of this technique. \
  \
-It can help you find job opportunities that are not advertised on any job boards. You can set up notifications for them and get to be one of the earliest applicants. Let me dive right in.\
+It can help you find job opportunities that are not advertised on any job boards. Let me dive right in.\
  \
 The technique is called “Master of Google Search Operators”. I call it this way. But when I mention it to people in the context of job search, not many people understand how to actually use it.
 
@@ -75,23 +75,6 @@ Note the Advanced Search page (<http://www.google.com/advanced_search>) that pro
 - filter by language (e.g., find pages only in English, Chinese, Russian, etc.)
 - date (filter by time)
 - usage rights (filter by Creative Commons license)
-
-Google also allows configuring alerts in a way that when a new job posting is published by a company, Google will notify you as soon as it indexes it. So you can stay on top of job opportunities at all times and be one of the first people to apply to them. To set your alerts up, follow the instructions below.
-
-- Change the sample searches I shared above to suit your preferences
-- Go to the Google Alerts page <https://www.google.com/alerts>
-- You need to log in using your Google account
-- Now enter your search string e.g. \
-  `javascript OR node.js “remote" site:https://jobs.lever.co/*`
-- Hit “Show Options”
-- Configure frequency, region, and email you’d like the notifications to be delivered to
-- Hit “Create Alert”
-
-![](https://cdn-images-1.medium.com/max/1600/1*QXIX8lxtY2I6_inB8P44mQ.png)
-
-![](https://cdn-images-1.medium.com/max/1600/1*3on7QbsERUOOL7lTWUAphg.png)
-
-I also recommend creating a new folder in your inbox to filter out these notifications to to prevent your inbox from cluttering. This option is really powerful because you can configure the search to deliver any sort of job postings to your inbox as soon as they are indexed by Google, you can even configure it to include a specific company website and you can also use these tips to refine your searches in your daily life.
 
 If you are interested in learning more about Google Search Operators and how they work, you can check out this detailed [list](https://docs.google.com/document/d/1ydVaJJeL1EYbWtlfj9TPfBTE5IBADkQfZrQaBZxqXGs/edit) by Daniel M. Russell. It can help you improve your daily search skills.
 
